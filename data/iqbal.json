@@ -1,825 +1,285 @@
 {
- "updated": "2026-12-04T07:05:10+00:00",
+ "updated": "2026-12-11T03:08:46+00:00",
  "source": "https://iqbalfoods.ca/shop?special_items=discount",
  "items": [
   {
-   "id": 74527,
-   "name": "Chicken Thigh Boneless (Per Lb)",
-   "price": 5.99,
+   "id": 74520,
+   "name": "Chicken Keema Regular Ground (Per Lb)",
+   "price": 4.79,
    "regular": 7.49,
-   "image": "https://static.tossdown.com/images/f188c8091aa36af839db188507983bdd.png",
-   "url": "https://iqbalfoods.ca/product/chicken-thigh-boneless-per-lb-74527",
+   "image": "https://static.tossdown.com/images/e681edd0bc990ede05431c5d63c81a3a.jpeg",
+   "url": "https://iqbalfoods.ca/product/chicken-keema-regular-ground-per-lb-74520",
    "category": "Meat - Chicken"
   },
   {
-   "id": 86241,
-   "name": "Chicken Leg Cleaned Skin Off (Per Lb)",
-   "price": 3.59,
-   "regular": 4.75,
-   "image": "https://static.tossdown.com/images/90949b6cfd26574a426edea70f6f3485.png",
-   "url": "https://iqbalfoods.ca/product/chicken-leg-cleaned-skin-off-per-lb-86241",
+   "id": 74530,
+   "name": "Chicken Whole Cleaned (Avg- 3 - 3.5 Lbs. Each)",
+   "price": 14.14,
+   "regular": 18.69,
+   "image": "https://static.tossdown.com/images/54e0f485f4daf036e45e7ec3e246ef67.png",
+   "url": "https://iqbalfoods.ca/product/chicken-whole-cleaned-avg-3-3-5-lbs-each-74530",
    "category": "Meat - Chicken"
   },
   {
-   "id": 74502,
-   "name": "Beef Boneless (Per Lb)",
-   "price": 9.59,
+   "id": 74511,
+   "name": "Beef Nihari Shank Boneless (per Lb)",
+   "price": 10.79,
    "regular": 12.49,
-   "image": "https://static.tossdown.com/images/5b23d004-b119-470f-9e91-b401bdfb4170.webp",
-   "url": "https://iqbalfoods.ca/product/beef-boneless-per-lb-74502",
+   "image": "https://static.tossdown.com/images/dc2e0e1d-e7dd-44ab-a0cc-23e015d96924.webp",
+   "url": "https://iqbalfoods.ca/product/beef-nihari-shank-boneless-per-lb-74511",
    "category": "Meat - Beef"
   },
   {
-   "id": 86435,
-   "name": "Mutton (Lamb) Keema (Per Lb)",
-   "price": 10.19,
-   "regular": 12.49,
-   "image": "https://static.tossdown.com/images/e37b2da0-4558-4f03-b512-34ee89113ecf.webp",
-   "url": "https://iqbalfoods.ca/product/mutton-lamb-keema-per-lb-86435",
+   "id": 74546,
+   "name": "Lamb Shank FROZEN (per Lb)",
+   "price": 7.79,
+   "regular": 9.99,
+   "image": "https://static.tossdown.com/images/33d8147b85d2b162974f6f99613b37a1.png",
+   "url": "https://iqbalfoods.ca/product/lamb-shank-frozen-per-lb-74546",
    "category": "Meat- Goat/ Lamb"
   },
   {
-   "id": 86437,
-   "name": "Lamb Paya White With Skin - Per LB",
+   "id": 205056,
+   "name": "Marinated Tandoori BBQ Chicken Leg AS IS (per Lb)",
    "price": 4.79,
-   "regular": 5.65,
-   "image": "https://static.tossdown.com/images/776c2a30d4402b8c5126edd7ad111c5e.png",
-   "url": "https://iqbalfoods.ca/product/lamb-paya-white-with-skin-per-lb-86437",
-   "category": "Meat- Goat/ Lamb"
+   "regular": 6.35,
+   "image": "https://static.tossdown.com/images/15c79a1b-6676-484b-a86a-e90f46d930a6.jpg",
+   "url": "https://iqbalfoods.ca/product/marinated-tandoori-bbq-chicken-leg-as-is-per-lb-205056",
+   "category": "Marinated Meat"
   },
   {
-   "id": 299430,
-   "name": "Lamb Paya Burnt - Per Lb",
-   "price": 4.79,
+   "id": 91733,
+   "name": "Avocado Bag (5/6 Pk)",
+   "price": 3.59,
+   "regular": 4.99,
+   "image": "https://static.tossdown.com/images/61133713-498a-4d67-b13f-44d5da92ebfc.webp",
+   "url": "https://iqbalfoods.ca/product/avocado-bag-5-6-pk-91733",
+   "category": "Fruits & Vegetables"
+  },
+  {
+   "id": 86823,
+   "name": "Spinach Bunch - (Each)",
+   "price": 2.39,
+   "regular": 3.15,
+   "image": "https://static.tossdown.com/images/4f1827ad79dc3d64bbd83dfc6ee0ab5b.jpeg",
+   "url": "https://iqbalfoods.ca/product/spinach-bunch-each-86823",
+   "category": "Fruits & Vegetables"
+  },
+  {
+   "id": 86600,
+   "name": "Onion Yellow 10lb Bag Canada",
+   "price": 4.55,
    "regular": 6.25,
-   "image": "https://static.tossdown.com/images/17811e47-8683-4305-9d46-05a7089ffb89.webp",
-   "url": "https://iqbalfoods.ca/product/lamb-paya-burnt-per-lb-299430",
-   "category": "Meat- Goat/ Lamb"
-  },
-  {
-   "id": 187331,
-   "name": "Rohu Fish Frozen - (Approx. 8Lb each)",
-   "price": 19.12,
-   "regular": 39.12,
-   "image": "https://static.tossdown.com/images/f3391d50-acac-4826-9dd9-fc222b08d9f2.jpg",
-   "url": "https://iqbalfoods.ca/product/rohu-fish-frozen-approx-8lb-each-187331",
-   "category": "Seafood"
-  },
-  {
-   "id": 343497,
-   "name": "Garlic Fresh 500g - Each",
-   "price": 2.39,
-   "regular": 4.39,
-   "image": "https://static.tossdown.com/images/3d58965d-c66b-4660-8bd5-f80e4f0123cc.webp",
-   "url": "https://iqbalfoods.ca/product/garlic-fresh-500g-each-343497",
+   "image": "https://static.tossdown.com/images/d2a890b1d239e00685550d21511b9413.jpeg",
+   "url": "https://iqbalfoods.ca/product/onion-yellow-10lb-bag-canada-86600",
    "category": "Fruits & Vegetables"
   },
   {
-   "id": 90120,
-   "name": "Lettuce Head (Iceberg)- Each",
-   "price": 2.39,
+   "id": 86835,
+   "name": "Apple- Royal Gala - Per Lb",
+   "price": 1.89,
+   "regular": 2.39,
+   "image": "https://static.tossdown.com/images/be90ce95a44bce729d95b52fbb45dd9f.jpg",
+   "url": "https://iqbalfoods.ca/product/apple-royal-gala-per-lb-86835",
+   "category": "Fruits & Vegetables"
+  },
+  {
+   "id": 111580,
+   "name": "Grapes Green- By Lb",
+   "price": 2.99,
+   "regular": 5.65,
+   "image": "https://static.tossdown.com/images/ba37ccacab1acff2b464e176fcf6c809.jpeg",
+   "url": "https://iqbalfoods.ca/product/grapes-green-by-lb-111580",
+   "category": "Fruits & Vegetables"
+  },
+  {
+   "id": 99678,
+   "name": "Cabbage Green - Approx 3lb Each",
+   "price": 2.15,
    "regular": 3.09,
-   "image": "https://static.tossdown.com/images/d61c9aab88b5fd27bd8d5bed92423cba.jpg",
-   "url": "https://iqbalfoods.ca/product/lettuce-head-iceberg-each-90120",
+   "image": "https://static.tossdown.com/images/044c60c9c7125bb35918c10c9c0a40c4.jpeg",
+   "url": "https://iqbalfoods.ca/product/cabbage-green-approx-3lb-each-99678",
    "category": "Fruits & Vegetables"
   },
   {
-   "id": 86596,
-   "name": "Cilantro Coriander Bunch (Each)- Product Of Ontario",
-   "price": 1.19,
-   "regular": 1.89,
-   "image": "https://static.tossdown.com/images/f9b55850bbd6ba0541f30fa0f14f9844.jpeg",
-   "url": "https://iqbalfoods.ca/product/cilantro-coriander-bunch-each-product-of-ontario-86596",
-   "category": "Fruits & Vegetables"
-  },
-  {
-   "id": 306434,
-   "name": "Carrot Red Chinese - Per Lb",
-   "price": 1.19,
-   "regular": 2.25,
-   "image": "https://static.tossdown.com/images/42db7756-e00e-4bea-a587-61ef8c9ec0b0.webp",
-   "url": "https://iqbalfoods.ca/product/carrot-red-chinese-per-lb-306434",
-   "category": "Fruits & Vegetables"
-  },
-  {
-   "id": 90125,
-   "name": "Green Pepper- Per Lb.",
-   "price": 2.39,
-   "regular": 3.75,
-   "image": "https://static.tossdown.com/images/40017d3bc1a26777b514d64f83cec04f.png",
-   "url": "https://iqbalfoods.ca/product/green-pepper-per-lb-90125",
-   "category": "Fruits & Vegetables"
-  },
-  {
-   "id": 336001,
-   "name": "Pomegranate - Each",
-   "price": 2.39,
-   "regular": 3.75,
-   "image": "https://static.tossdown.com/images/7f5415cc-7c95-42de-a430-dcf66bee1f81.webp",
-   "url": "https://iqbalfoods.ca/product/pomegranate-each-336001",
-   "category": "Fruits & Vegetables"
-  },
-  {
-   "id": 86840,
-   "name": "Orange Navel - Per Lb",
-   "price": 1.19,
-   "regular": 1.59,
-   "image": "https://static.tossdown.com/images/675a4dd1662a570b542c1bd74700acb3.jpeg",
-   "url": "https://iqbalfoods.ca/product/orange-navel-per-lb-86840",
-   "category": "Fruits & Vegetables"
-  },
-  {
-   "id": 166612,
-   "name": "Squash Long (Laukki)- Per Lb.",
-   "price": 1.19,
-   "regular": 2.89,
-   "image": "https://static.tossdown.com/images/f9ff5cd3d0bd47103bb00a0ea0e6e025.jpeg",
-   "url": "https://iqbalfoods.ca/product/squash-long-laukki-per-lb-166612",
-   "category": "Fruits & Vegetables"
-  },
-  {
-   "id": 91727,
-   "name": "Parsley Reg (Each Bunch)",
-   "price": 1.19,
-   "regular": 1.25,
-   "image": "https://static.tossdown.com/images/87c60e76c0f4b1b8fa4975220638eced.jpeg",
-   "url": "https://iqbalfoods.ca/product/parsley-reg-each-bunch-91727",
-   "category": "Fruits & Vegetables"
-  },
-  {
-   "id": 86847,
-   "name": "English Cucumber - Each",
-   "price": 1.19,
-   "regular": 2.49,
-   "image": "https://static.tossdown.com/images/17133364094466c16d122afb13f5211a.jpeg",
-   "url": "https://iqbalfoods.ca/product/english-cucumber-each-86847",
-   "category": "Fruits & Vegetables"
-  },
-  {
-   "id": 161357,
-   "name": "Papaya Ripe- Per Lb",
-   "price": 2.39,
-   "regular": 2.49,
-   "image": "https://static.tossdown.com/images/f66bb2d7a3dd29081228f58da3db69ec.jpg",
-   "url": "https://iqbalfoods.ca/product/papaya-ripe-per-lb-161357",
-   "category": "Fruits & Vegetables"
-  },
-  {
-   "id": 430203,
-   "name": "LAZEEZ DAL PURI 454GM 10PCS",
-   "price": 2.39,
-   "regular": 3.89,
-   "image": "https://static.tossdown.com/images/0d9d7c6f-2e6f-4e98-b1db-86c401395ac4.webp",
-   "url": "https://iqbalfoods.ca/product/lazeez-dal-puri-454gm-10pcs-430203",
+   "id": 452605,
+   "name": "Al Safa Pizza Cheese 12' 8 Slice 560g",
+   "price": 8.39,
+   "regular": 14.19,
+   "image": "https://static.tossdown.com/images/fd256664-569e-4b3b-baf2-26459191d598.webp",
+   "url": "https://iqbalfoods.ca/product/al-safa-pizza-cheese-12-8-slice-560g-452605",
    "category": "Frozen"
   },
   {
-   "id": 419127,
-   "name": "Lazeez Vegetable Samosa 400g (10 pieces)",
-   "price": 2.39,
-   "regular": 3.89,
-   "image": "https://static.tossdown.com/images/7f8752e5-3c50-4841-977c-48debabae558.webp",
-   "url": "https://iqbalfoods.ca/product/lazeez-vegetable-samosa-400g-10-pieces-419127",
+   "id": 452606,
+   "name": "Al Safa Pizza Chicken Supreme 12' 8 Slice 625g",
+   "price": 8.39,
+   "regular": 14.19,
+   "image": "https://static.tossdown.com/images/3a9d9931-4597-48c7-997b-ded1543f3f4b.webp",
+   "url": "https://iqbalfoods.ca/product/al-safa-pizza-chicken-supreme-12-8-slice-625g-452606",
    "category": "Frozen"
   },
   {
-   "id": 406086,
-   "name": "Ashoka Frozen Tandoori Naan 5 pcs.",
-   "price": 2.39,
-   "regular": 4.55,
-   "image": "https://static.tossdown.com/images/74d8e6d4-89bf-4f78-9366-eec52c6007b8.webp",
-   "url": "https://iqbalfoods.ca/product/ashoka-frozen-tandoori-naan-5-pcs-406086",
+   "id": 452607,
+   "name": "Al Safa Pizza Pepperoni 12' 8 Slice 580g",
+   "price": 8.39,
+   "regular": 14.19,
+   "image": "https://static.tossdown.com/images/6c3ce2a1-32de-4a07-971f-1cee4518c046.webp",
+   "url": "https://iqbalfoods.ca/product/al-safa-pizza-pepperoni-12-8-slice-580g-452607",
    "category": "Frozen"
   },
   {
-   "id": 439046,
-   "name": "Motherway Yogurt/Dahi  3.25 % 750g",
-   "price": 2.39,
-   "regular": 3.55,
-   "image": "https://static.tossdown.com/images/e5dfe1b4-e058-45a7-8e51-677e76c7b09e.webp",
-   "url": "https://iqbalfoods.ca/product/motherway-yogurt-dahi-3-25-750g-439046",
+   "id": 74358,
+   "name": "AlShamas Chicken Charcoal Kebab 560g 13 Pcs",
+   "price": 11.99,
+   "regular": 21.95,
+   "image": "https://static.tossdown.com/images/0d177795d4eb08f8ad8de5b2dab96138.png",
+   "url": "https://iqbalfoods.ca/product/alshamas-chicken-charcoal-kebab-560g-13-pcs-74358",
+   "category": "Frozen"
+  },
+  {
+   "id": 441054,
+   "name": "Burnbrae Large Brown Eggs 30/ pack",
+   "price": 11.39,
+   "regular": 15.25,
+   "image": "https://static.tossdown.com/images/4a6caa92-a8bb-442e-872b-aeec72e95ad4.webp",
+   "url": "https://iqbalfoods.ca/product/burnbrae-large-brown-eggs-30-pack-441054",
    "category": "Dairy"
   },
   {
-   "id": 439047,
-   "name": "Motherway Yogurt/Dahi 2.0% 750g",
-   "price": 2.39,
-   "regular": 3.55,
-   "image": "https://static.tossdown.com/images/c8b0d8d6-8a48-46f8-9076-7ca171af8cfd.webp",
-   "url": "https://iqbalfoods.ca/product/motherway-yogurt-dahi-2-0-750g-439047",
+   "id": 387881,
+   "name": "Motherway Dahi  2Kg 2% MF",
+   "price": 7.19,
+   "regular": 10.15,
+   "image": "https://static.tossdown.com/images/6881498e-fafb-4a54-8989-df5f2f699806.webp",
+   "url": "https://iqbalfoods.ca/product/motherway-dahi-2kg-2-mf-387881",
    "category": "Dairy"
   },
   {
-   "id": 452380,
-   "name": "Global Choice Poha Thick 2Lb",
-   "price": 2.39,
-   "regular": 4.25,
-   "image": "https://static.tossdown.com/images/e9348b60-18c9-45c6-b5a8-d094ecb40a1d.webp",
-   "url": "https://iqbalfoods.ca/product/global-choice-poha-thick-2lb-452380",
-   "category": "Grocery"
+   "id": 387880,
+   "name": "Motherway Dahi 2Kg 3.25%",
+   "price": 7.19,
+   "regular": 10.15,
+   "image": "https://static.tossdown.com/images/b41925c7-0a4e-40c9-9dee-40fcbf3ca514.webp",
+   "url": "https://iqbalfoods.ca/product/motherway-dahi-2kg-3-25-387880",
+   "category": "Dairy"
   },
   {
-   "id": 452661,
-   "name": "ITN Fried Onion 400g",
-   "price": 1.19,
-   "regular": 3.85,
-   "image": "https://static.tossdown.com/images/d9b7e2e3-d359-432d-bf7d-e2634f2aea99.webp",
-   "url": "https://iqbalfoods.ca/product/itn-fried-onion-400g-452661",
-   "category": "Grocery"
-  },
-  {
-   "id": 97822,
-   "name": "Knorr Chatt Patta Noodles 4Pk",
-   "price": 2.39,
-   "regular": 3.89,
-   "image": "https://static.tossdown.com/images/cb1f1e892b2602ef829df6f10ecd7a9f.jpeg",
-   "url": "https://iqbalfoods.ca/product/knorr-chatt-patta-noodles-4pk-97822",
-   "category": "Grocery"
-  },
-  {
-   "id": 74500,
-   "name": "Windsor Table Salt 1Kg",
-   "price": 1.19,
-   "regular": 2.35,
-   "image": "https://static.tossdown.com/images/37683caa2760759f33b94b22ef62dc8e.jpg",
-   "url": "https://iqbalfoods.ca/product/windsor-table-salt-1kg-74500",
-   "category": "Grocery"
-  },
-  {
-   "id": 91757,
-   "name": "Carnation Evaporated Milk 354ml",
-   "price": 2.39,
-   "regular": 3.89,
-   "image": "https://static.tossdown.com/images/ad26e1d38be1e2762f63edfbffa3970b.jpeg",
-   "url": "https://iqbalfoods.ca/product/carnation-evaporated-milk-354ml-91757",
-   "category": "Grocery"
-  },
-  {
-   "id": 97821,
-   "name": "Knorr Chicken Noodles 4Pk",
-   "price": 2.39,
-   "regular": 3.89,
-   "image": "https://static.tossdown.com/images/a390c82ecc9ce786f206132b48703641.jpeg",
-   "url": "https://iqbalfoods.ca/product/knorr-chicken-noodles-4pk-97821",
-   "category": "Grocery"
-  },
-  {
-   "id": 97124,
-   "name": "Bikano Snacks 150g Khata Metha",
-   "price": 1.19,
-   "regular": 2.35,
-   "image": "https://static.tossdown.com/images/059ccb440ca3d40fa06ed89f5008f8ac.jpeg",
-   "url": "https://iqbalfoods.ca/product/bikano-snacks-150g-khata-metha-97124",
+   "id": 450969,
+   "name": "Crispy Namak Para 360gm",
+   "price": 3.59,
+   "regular": 5.15,
+   "image": "https://static.tossdown.com/images/64f20532-0b9e-4638-9882-aa2537f5fe16.webp",
+   "url": "https://iqbalfoods.ca/product/crispy-namak-para-360gm-450969",
    "category": "Snacks & Cookies"
   },
   {
-   "id": 198408,
-   "name": "Mom Made Snack Namak Para 300g",
-   "price": 2.39,
-   "regular": 3.89,
-   "image": "https://static.tossdown.com/images/8531e21e-46f7-4e22-a3f4-d2b5bc55cf41.webp",
-   "url": "https://iqbalfoods.ca/product/mom-made-snack-namak-para-300g-198408",
+   "id": 450968,
+   "name": "Crispy Masala Para 360gm",
+   "price": 3.59,
+   "regular": 5.15,
+   "image": "https://static.tossdown.com/images/cc8846a1-5660-4e81-a159-d6bcad05f8fe.webp",
+   "url": "https://iqbalfoods.ca/product/crispy-masala-para-360gm-450968",
    "category": "Snacks & Cookies"
   },
   {
-   "id": 198413,
-   "name": "Mom Made Snack Spicy Para 300g",
-   "price": 2.39,
-   "regular": 3.89,
-   "image": "https://static.tossdown.com/images/95c07e62-2dd8-4911-a021-deb4e9e9b196.webp",
-   "url": "https://iqbalfoods.ca/product/mom-made-snack-spicy-para-300g-198413",
+   "id": 450967,
+   "name": "Crispy Chat Papdi 300gm",
+   "price": 3.59,
+   "regular": 5.15,
+   "image": "https://static.tossdown.com/images/68ae260e-b188-4829-bc63-b586480d3747.webp",
+   "url": "https://iqbalfoods.ca/product/crispy-chat-papdi-300gm-450967",
    "category": "Snacks & Cookies"
   },
   {
-   "id": 97120,
-   "name": "Bikano Snacks 150g All In One",
-   "price": 1.19,
-   "regular": 2.99,
-   "image": "https://static.tossdown.com/images/74b6aeaea851a4ddce7d6dc3b98eb01b.jpeg",
-   "url": "https://iqbalfoods.ca/product/bikano-snacks-150g-all-in-one-97120",
+   "id": 111726,
+   "name": "Lays Sour Cream And Onion Flavor 200g.",
+   "price": 3.59,
+   "regular": 6.45,
+   "image": "https://static.tossdown.com/images/c757d65a4519ec2bd163b50093941056.jpeg",
+   "url": "https://iqbalfoods.ca/product/lays-sour-cream-and-onion-flavor-200g-111726",
    "category": "Snacks & Cookies"
   },
   {
-   "id": 198406,
-   "name": "Mom Made Snack Chat Papdi 300g",
-   "price": 2.39,
-   "regular": 3.89,
-   "image": "https://static.tossdown.com/images/56e2d4e4-5cc2-463a-b074-deb7eb2003c3.jpg",
-   "url": "https://iqbalfoods.ca/product/mom-made-snack-chat-papdi-300g-198406",
+   "id": 431055,
+   "name": "Lay's Tomato Tango 200g",
+   "price": 3.59,
+   "regular": 6.45,
+   "image": "https://static.tossdown.com/images/20623d91-2539-446b-83a6-284050ce53d0.webp",
+   "url": "https://iqbalfoods.ca/product/lays-tomato-tango-200g-431055",
    "category": "Snacks & Cookies"
   },
   {
-   "id": 179714,
-   "name": "Saidoon Bakery WHITE Pita 5pk 300g",
-   "price": 1.19,
-   "regular": 1.55,
-   "image": "https://static.tossdown.com/images/6e9cdf2ca37690429fdc3a0c33aea9d4.jpeg",
-   "url": "https://iqbalfoods.ca/product/saidoon-bakery-white-pita-5pk-300g-179714",
-   "category": "Bakery"
+   "id": 96213,
+   "name": "Crispy Cake Rusk Almond 550g",
+   "price": 5.99,
+   "regular": 8.15,
+   "image": "https://static.tossdown.com/images/24e55cac9cc9e1404b6b557666901797.png",
+   "url": "https://iqbalfoods.ca/product/crispy-cake-rusk-almond-550g-96213",
+   "category": "Snacks & Cookies"
   },
   {
-   "id": 98416,
-   "name": "Saidoon Bakery Whole Wheat Pita 5pk 300g",
-   "price": 1.19,
-   "regular": 1.55,
-   "image": "https://static.tossdown.com/images/f0029b018b683679e3036775096612e7.jpeg",
-   "url": "https://iqbalfoods.ca/product/saidoon-bakery-whole-wheat-pita-5pk-300g-98416",
-   "category": "Bakery"
+   "id": 431039,
+   "name": "Lay's Hot & Sweet Chilli 200g",
+   "price": 3.59,
+   "regular": 6.45,
+   "image": "https://static.tossdown.com/images/8ee40c47-5dd3-457f-bc98-96bfb4913f84.webp",
+   "url": "https://iqbalfoods.ca/product/lays-hot-sweet-chilli-200g-431039",
+   "category": "Snacks & Cookies"
   },
   {
-   "id": 198400,
-   "name": "Mom Made Paratha Methi 400 G",
-   "price": 2.39,
-   "regular": 3.55,
-   "image": "https://static.tossdown.com/images/3a19a313-4a57-4df0-a7ac-5d45de34f8ab.jpg",
-   "url": "https://iqbalfoods.ca/product/mom-made-paratha-methi-400-g-198400",
-   "category": "Bakery"
+   "id": 96215,
+   "name": "Crispy Cake Rusk Regular 550g",
+   "price": 5.99,
+   "regular": 8.39,
+   "image": "https://static.tossdown.com/images/66415c6b7d9551e8737fc666baa2369b1.png",
+   "url": "https://iqbalfoods.ca/product/crispy-cake-rusk-regular-550g-96215",
+   "category": "Snacks & Cookies"
   },
   {
-   "id": 198401,
-   "name": "Mom Made Paratha Plain 400 G",
-   "price": 2.39,
-   "regular": 3.55,
-   "image": "https://static.tossdown.com/images/89098f54-2bce-45bf-813c-3bce4a734051.jpg",
-   "url": "https://iqbalfoods.ca/product/mom-made-paratha-plain-400-g-198401",
-   "category": "Bakery"
+   "id": 187417,
+   "name": "Lays Magic Masala Flavor 200g",
+   "price": 3.59,
+   "regular": 6.45,
+   "image": "https://static.tossdown.com/images/239e93c5-6d1a-490c-a299-86a33250b143.webp",
+   "url": "https://iqbalfoods.ca/product/lays-magic-masala-flavor-200g-187417",
+   "category": "Snacks & Cookies"
   },
   {
-   "id": 198402,
-   "name": "Mom Made Paratha Roti Missi 400 G",
-   "price": 2.39,
-   "regular": 3.55,
-   "image": "https://static.tossdown.com/images/a9b46edd-f981-4ad1-a5e6-4d5f1c3ce468.jpg",
-   "url": "https://iqbalfoods.ca/product/mom-made-paratha-roti-missi-400-g-198402",
-   "category": "Bakery"
+   "id": 74489,
+   "name": "Tapal Danedar 220 Tea Bags 687g",
+   "price": 9.59,
+   "regular": 15.49,
+   "image": "https://static.tossdown.com/images/6111d0bb6f0c295edd4fd332d23328d51.png",
+   "url": "https://iqbalfoods.ca/product/tapal-danedar-220-tea-bags-687g-74489",
+   "category": "Tea & Coffee"
   },
   {
-   "id": 198403,
-   "name": "Mom Made Paratha Spicy 400 G",
-   "price": 2.39,
-   "regular": 3.55,
-   "image": "https://static.tossdown.com/images/4808e43d-13a7-4208-b1b0-fb610289a10a.jpg",
-   "url": "https://iqbalfoods.ca/product/mom-made-paratha-spicy-400-g-198403",
-   "category": "Bakery"
-  },
-  {
-   "id": 451320,
-   "name": "COLA ONE CARBONATED FLAVORED DRINK 250ML",
-   "price": 0.59,
-   "regular": 1.69,
-   "image": "https://static.tossdown.com/images/5d2b8280-c985-4862-8c35-dd8c5666e4a8.webp",
-   "url": "https://iqbalfoods.ca/product/cola-one-carbonated-flavored-drink-250ml-451320",
-   "category": "Beverages"
-  },
-  {
-   "id": 440905,
-   "name": "KINZA COLA ORIGINAL 320ML",
-   "price": 0.95,
-   "regular": 1.95,
-   "image": "https://static.tossdown.com/images/47da8678-ad1b-4045-9c94-4cd14d4d30c0.webp",
-   "url": "https://iqbalfoods.ca/product/kinza-cola-original-320ml-440905",
-   "category": "Beverages"
-  },
-  {
-   "id": 451326,
-   "name": "TROPIC SUN COCONUT WATER 330ML",
-   "price": 1.19,
-   "regular": 1.95,
-   "image": "https://static.tossdown.com/images/df672501-d6f4-403e-ab3e-0e257cfaf891.webp",
-   "url": "https://iqbalfoods.ca/product/tropic-sun-coconut-water-330ml-451326",
-   "category": "Beverages"
-  },
-  {
-   "id": 441524,
-   "name": "FORK AND SPOON 24 PCS SET PLASTIC CD21-26",
-   "price": 2.39,
-   "regular": 3.29,
-   "image": "https://static.tossdown.com/images/66952453-595d-4006-af41-ba157a879e8a.webp",
-   "url": "https://iqbalfoods.ca/product/fork-and-spoon-24-pcs-set-plastic-cd21-26-441524",
-   "category": "Household Items"
-  },
-  {
-   "id": 441526,
-   "name": "HANGER 5 PC SET CD19-03",
-   "price": 2.39,
-   "regular": 3.29,
-   "image": "https://static.tossdown.com/images/4550035d-4418-4811-bb31-7bbefd0ea986.webp",
-   "url": "https://iqbalfoods.ca/product/hanger-5-pc-set-cd19-03-441526",
-   "category": "Household Items"
-  },
-  {
-   "id": 441525,
-   "name": "CONTAINER 3 PIECE SET CD15-10",
-   "price": 1.19,
-   "regular": 3.95,
-   "image": "https://static.tossdown.com/images/948acbda-668d-422c-a424-73f609b380cf.webp",
-   "url": "https://iqbalfoods.ca/product/container-3-piece-set-cd15-10-441525",
-   "category": "Household Items"
-  },
-  {
-   "id": 441629,
-   "name": "3 PCS KITCHEN SCRUBBER #IQ16-03",
-   "price": 2.39,
-   "regular": 3.29,
-   "image": "https://static.tossdown.com/images/f5b336c2-70f5-46b6-b936-84978772e8bd.webp",
-   "url": "https://iqbalfoods.ca/product/3-pcs-kitchen-scrubber-iq16-03-441629",
-   "category": "Household Items"
-  },
-  {
-   "id": 441630,
-   "name": "5 PCS KITCHEN SCRUBER #IQ16-04",
-   "price": 2.39,
-   "regular": 3.29,
-   "image": "https://static.tossdown.com/images/944065ab-2aeb-483a-899a-d606e073ae6f.webp",
-   "url": "https://iqbalfoods.ca/product/5-pcs-kitchen-scruber-iq16-04-441630",
-   "category": "Household Items"
-  },
-  {
-   "id": 441631,
-   "name": "5 PCS RAZOR SET #IQ50-04- MEN",
-   "price": 1.19,
-   "regular": 3.95,
-   "image": "https://static.tossdown.com/images/ed4d604e-9dc0-4741-8e6b-3cd0b7c0899b.webp",
-   "url": "https://iqbalfoods.ca/product/5-pcs-razor-set-iq50-04-men-441631",
-   "category": "Household Items"
-  },
-  {
-   "id": 441633,
-   "name": "80 PCS KITCHEN WIPES",
-   "price": 2.39,
-   "regular": 3.29,
-   "image": "https://static.tossdown.com/images/21695d9b-de9b-4ccf-8960-20b43b1e85c0.webp",
-   "url": "https://iqbalfoods.ca/product/80-pcs-kitchen-wipes-441633",
-   "category": "Household Items"
-  },
-  {
-   "id": 441634,
-   "name": "GLASS CONTAINER 370ML SMALL SIZE CD38-03",
-   "price": 2.39,
-   "regular": 3.29,
-   "image": "https://static.tossdown.com/images/6055aeaf-ec17-4abe-9925-71d50330c79f.webp",
-   "url": "https://iqbalfoods.ca/product/glass-container-370ml-small-size-cd38-03-441634",
-   "category": "Household Items"
-  },
-  {
-   "id": 441635,
-   "name": "GLASS CONTAINER 640ML MEDIUM SIZE CD38-04",
-   "price": 2.39,
-   "regular": 4.65,
-   "image": "https://static.tossdown.com/images/44e84c7a-cbb5-4685-9ef0-02030247972b.webp",
-   "url": "https://iqbalfoods.ca/product/glass-container-640ml-medium-size-cd38-04-441635",
-   "category": "Household Items"
-  },
-  {
-   "id": 443072,
-   "name": "3 pcs Roaster Pan 35.2*24.7*2.4 cm",
-   "price": 2.39,
-   "regular": 3.29,
-   "image": "https://static.tossdown.com/images/eaa047c6-114d-48d5-8827-126436e2ffc3.webp",
-   "url": "https://iqbalfoods.ca/product/3-pcs-roaster-pan-35-2-24-7-2-4-cm-443072",
-   "category": "Household Items"
-  },
-  {
-   "id": 443074,
-   "name": "Fannest Drawstring Garbage Bag 20's",
-   "price": 1.19,
-   "regular": 2.65,
-   "image": "https://static.tossdown.com/images/639816e1-6479-49c9-af48-35187af59b84.webp",
-   "url": "https://iqbalfoods.ca/product/fannest-drawstring-garbage-bag-20s-443074",
-   "category": "Household Items"
-  },
-  {
-   "id": 443075,
-   "name": "Fannest Drawstring Garbage Bag 30's",
-   "price": 1.19,
-   "regular": 3.29,
-   "image": "https://static.tossdown.com/images/6352360d-f18b-486e-b6a4-a573c9f09f23.webp",
-   "url": "https://iqbalfoods.ca/product/fannest-drawstring-garbage-bag-30s-443075",
-   "category": "Household Items"
-  },
-  {
-   "id": 451309,
-   "name": "PAPER CUP 20 PCS SET PAPER 120ML CD21-05",
-   "price": 2.39,
-   "regular": 3.29,
+   "id": 452577,
+   "name": "Chennai Caters Sunflower Oil 3Ltr",
+   "price": 10.79,
+   "regular": 16.49,
    "image": "https://static.tossdown.com/logos/f3473786-f8c8-4c6f-88a4-a2d27d853585.png",
-   "url": "https://iqbalfoods.ca/product/paper-cup-20-pcs-set-paper-120ml-cd21-05-451309",
-   "category": "Household Items"
+   "url": "https://iqbalfoods.ca/product/chennai-caters-sunflower-oil-3ltr-452577",
+   "category": "Oil and Ghee"
   },
   {
-   "id": 451310,
-   "name": "PUREST HAND SOAP LAVENDER 500ML",
-   "price": 1.19,
-   "regular": 3.29,
-   "image": "https://static.tossdown.com/images/529e7d43-14e9-40ba-afa2-8e07e9074b9e.webp",
-   "url": "https://iqbalfoods.ca/product/purest-hand-soap-lavender-500ml-451310",
-   "category": "Household Items"
+   "id": 187323,
+   "name": "Brar Desi Ghee 1.6kg",
+   "price": 26.99,
+   "regular": 36.99,
+   "image": "https://static.tossdown.com/images/a81f9b75-d924-4ee0-8418-c5218ea939b1.jpg",
+   "url": "https://iqbalfoods.ca/product/brar-desi-ghee-1-6kg-187323",
+   "category": "Oil and Ghee"
   },
   {
-   "id": 451311,
-   "name": "PUREST LIQUID HAND SOAP KIWI 500ML",
-   "price": 1.19,
-   "regular": 3.29,
-   "image": "https://static.tossdown.com/images/fc744a93-5dcc-4756-b194-73940d5802b3.webp",
-   "url": "https://iqbalfoods.ca/product/purest-liquid-hand-soap-kiwi-500ml-451311",
-   "category": "Household Items"
-  },
-  {
-   "id": 451312,
-   "name": "PUREST LIQUID HAND SOAP MIX BERRY 500ML",
-   "price": 1.19,
-   "regular": 3.29,
-   "image": "https://static.tossdown.com/logos/f3473786-f8c8-4c6f-88a4-a2d27d853585.png",
-   "url": "https://iqbalfoods.ca/product/purest-liquid-hand-soap-mix-berry-500ml-451312",
-   "category": "Household Items"
-  },
-  {
-   "id": 451313,
-   "name": "PUREST LIQUID HAND SOAP OCEAN 500ML",
-   "price": 1.19,
-   "regular": 3.29,
-   "image": "https://static.tossdown.com/images/6465ff4f-0a8f-40a2-af40-c86d944e9f8a.webp",
-   "url": "https://iqbalfoods.ca/product/purest-liquid-hand-soap-ocean-500ml-451313",
-   "category": "Household Items"
-  },
-  {
-   "id": 451314,
-   "name": "PUREST LIQUID HAND SOAP ROSE 500ML",
-   "price": 1.19,
-   "regular": 3.29,
-   "image": "https://static.tossdown.com/images/aec8a020-e879-4132-a259-f6038514157c.webp",
-   "url": "https://iqbalfoods.ca/product/purest-liquid-hand-soap-rose-500ml-451314",
-   "category": "Household Items"
-  },
-  {
-   "id": 438474,
-   "name": "FANNEST RECTANGULAR ALUMINUM TRAY SET OF 5- 20.5X12.5 CM",
-   "price": 2.39,
-   "regular": 3.95,
-   "image": "https://static.tossdown.com/images/667dcee8-cebb-4e35-a6eb-5e5ce8643968.webp",
-   "url": "https://iqbalfoods.ca/product/fannest-rectangular-aluminum-tray-set-of-5-20-5x12-5-cm-438474",
-   "category": "Household Items"
-  },
-  {
-   "id": 438464,
-   "name": "DISPOSABLE BOWL SET 10PCS",
-   "price": 1.19,
-   "regular": 2.65,
-   "image": "https://static.tossdown.com/images/d2d676fb-79e3-4fe4-bb1c-b9328855a774.webp",
-   "url": "https://iqbalfoods.ca/product/disposable-bowl-set-10pcs-438464",
-   "category": "Household Items"
-  },
-  {
-   "id": 438465,
-   "name": "DISPOSABLE ROUND PLATE SET 10 INCH 10PCS",
-   "price": 2.39,
-   "regular": 3.95,
-   "image": "https://static.tossdown.com/images/f9edbe95-d5ce-4dff-8067-1b580c491bff.webp",
-   "url": "https://iqbalfoods.ca/product/disposable-round-plate-set-10-inch-10pcs-438465",
-   "category": "Household Items"
-  },
-  {
-   "id": 438466,
-   "name": "DISPOSABLE ROUND PLATE SET 6 INCH 10PCS",
-   "price": 1.19,
-   "regular": 1.99,
-   "image": "https://static.tossdown.com/images/6bff5477-8c6d-47fe-98d3-43512b554248.webp",
-   "url": "https://iqbalfoods.ca/product/disposable-round-plate-set-6-inch-10pcs-438466",
-   "category": "Household Items"
-  },
-  {
-   "id": 438467,
-   "name": "DISPOSABLE ROUND PLATE SET 7 INCH 10PCS",
-   "price": 1.19,
-   "regular": 2.65,
-   "image": "https://static.tossdown.com/images/8a318386-355b-42e1-9f9b-b329d718a8ea.webp",
-   "url": "https://iqbalfoods.ca/product/disposable-round-plate-set-7-inch-10pcs-438467",
-   "category": "Household Items"
-  },
-  {
-   "id": 438468,
-   "name": "FANNEST ALUMINUM FOIL 30CMX10M- EACH",
-   "price": 2.39,
-   "regular": 5.29,
-   "image": "https://static.tossdown.com/images/e6ee1e1e-9ec5-4ff7-a527-9de81068bf89.webp",
-   "url": "https://iqbalfoods.ca/product/fannest-aluminum-foil-30cmx10m-each-438468",
-   "category": "Household Items"
-  },
-  {
-   "id": 438469,
-   "name": "FANNEST ALUMINUM FOIL 30CMX20M- EACH",
-   "price": 2.39,
-   "regular": 6.59,
-   "image": "https://static.tossdown.com/images/1beb8d2f-a0db-45bd-aaf7-07a7e741d101.webp",
-   "url": "https://iqbalfoods.ca/product/fannest-aluminum-foil-30cmx20m-each-438469",
-   "category": "Household Items"
-  },
-  {
-   "id": 438470,
-   "name": "FANNEST ALUMINUM FOIL 30CMX5M- EACH",
-   "price": 2.39,
-   "regular": 3.29,
-   "image": "https://static.tossdown.com/images/17c4a7a4-3568-4da2-8b4c-b17b32666846.webp",
-   "url": "https://iqbalfoods.ca/product/fannest-aluminum-foil-30cmx5m-each-438470",
-   "category": "Household Items"
-  },
-  {
-   "id": 438483,
-   "name": "ROUND 3 COMPARTMENT DSPSBLE PLATE SET 10 INCHES- 10PCS",
-   "price": 2.39,
-   "regular": 3.95,
-   "image": "https://static.tossdown.com/images/435b97bc-f53a-446f-bbb0-d4deccea82c2.webp",
-   "url": "https://iqbalfoods.ca/product/round-3-compartment-dspsble-plate-set-10-inches-10pcs-438483",
-   "category": "Household Items"
-  },
-  {
-   "id": 438472,
-   "name": "FANNEST RECTANGULAR ALUMINUM TRAY 25X14.5 CM - SET OF 3",
-   "price": 2.39,
-   "regular": 3.95,
-   "image": "https://static.tossdown.com/images/1ff81ea1-e9fa-46ec-b30c-9bfbcb7f35f4.webp",
-   "url": "https://iqbalfoods.ca/product/fannest-rectangular-aluminum-tray-25x14-5-cm-set-of-3-438472",
-   "category": "Household Items"
-  },
-  {
-   "id": 438473,
-   "name": "FANNEST RECTANGULAR ALUMINUM TRAY SET OF 3- 31X19 CM",
-   "price": 2.39,
-   "regular": 5.29,
-   "image": "https://static.tossdown.com/images/2604404f-9148-4a40-b8ff-6a4b225c06c9.webp",
-   "url": "https://iqbalfoods.ca/product/fannest-rectangular-aluminum-tray-set-of-3-31x19-cm-438473",
-   "category": "Household Items"
-  },
-  {
-   "id": 438475,
-   "name": "FANNEST RECTANGULAR ALUMINUM TRAY SET OF 6- 14.5X11 CM",
-   "price": 2.39,
-   "regular": 3.29,
-   "image": "https://static.tossdown.com/images/286fc0e5-dce2-477b-bf6a-0943c0ec40d9.webp",
-   "url": "https://iqbalfoods.ca/product/fannest-rectangular-aluminum-tray-set-of-6-14-5x11-cm-438475",
-   "category": "Household Items"
-  },
-  {
-   "id": 438476,
-   "name": "FANNEST RECTANGULAR ALUMINUM TRAY SET OF 5- 17.5 X 11 CM",
-   "price": 2.39,
-   "regular": 3.29,
-   "image": "https://static.tossdown.com/images/e8c7b3c2-2448-4e8f-8b07-1bdef7720291.webp",
-   "url": "https://iqbalfoods.ca/product/fannest-rectangular-aluminum-tray-set-of-5-17-5-x-11-cm-438476",
-   "category": "Household Items"
-  },
-  {
-   "id": 438482,
-   "name": "ROUND 3 COMPARTMENT DISPOSABLE PLATE 9 INCHES- 10PCS",
-   "price": 2.39,
-   "regular": 3.29,
-   "image": "https://static.tossdown.com/images/8d66269c-1f79-4180-b68c-2473cdb2dd20.webp",
-   "url": "https://iqbalfoods.ca/product/round-3-compartment-disposable-plate-9-inches-10pcs-438482",
-   "category": "Household Items"
-  },
-  {
-   "id": 441622,
-   "name": "Palmolive Dish Washing Liquid Lemon 828ml",
-   "price": 2.39,
-   "regular": 5.05,
-   "image": "https://static.tossdown.com/images/e55c2c1c-2e6d-41d6-b0ad-bfe203b07778.webp",
-   "url": "https://iqbalfoods.ca/product/palmolive-dish-washing-liquid-lemon-828ml-441622",
-   "category": "Household Items"
-  },
-  {
-   "id": 443070,
-   "name": "Fork 20 pc set Plastic cd21-25a",
-   "price": 2.39,
-   "regular": 3.29,
-   "image": "https://static.tossdown.com/logos/f3473786-f8c8-4c6f-88a4-a2d27d853585.png",
-   "url": "https://iqbalfoods.ca/product/fork-20-pc-set-plastic-cd21-25a-443070",
-   "category": "Household Items"
-  },
-  {
-   "id": 441521,
-   "name": "PAPER CUP 25 PCS SET 12 OZ. CD21-09",
-   "price": 2.39,
-   "regular": 5.29,
-   "image": "https://static.tossdown.com/logos/f3473786-f8c8-4c6f-88a4-a2d27d853585.png",
-   "url": "https://iqbalfoods.ca/product/paper-cup-25-pcs-set-12-oz-cd21-09-441521",
-   "category": "Household Items"
-  },
-  {
-   "id": 441523,
-   "name": "FORK 20 PC SET PLASTIC CD21-25A",
-   "price": 2.39,
-   "regular": 3.29,
-   "image": "https://static.tossdown.com/logos/f3473786-f8c8-4c6f-88a4-a2d27d853585.png",
-   "url": "https://iqbalfoods.ca/product/fork-20-pc-set-plastic-cd21-25a-441523",
-   "category": "Household Items"
-  },
-  {
-   "id": 441528,
-   "name": "BARBEQUE ROUND ALUMINUM FOIL SET 10PCS- 16CM",
-   "price": 2.39,
-   "regular": 3.95,
-   "image": "https://static.tossdown.com/logos/f3473786-f8c8-4c6f-88a4-a2d27d853585.png",
-   "url": "https://iqbalfoods.ca/product/barbeque-round-aluminum-foil-set-10pcs-16cm-441528",
-   "category": "Household Items"
-  },
-  {
-   "id": 441529,
-   "name": "BARBEQUE SQUARE ALUMINUM FOIL SET 10PCS- 16CM",
-   "price": 2.39,
-   "regular": 3.95,
-   "image": "https://static.tossdown.com/logos/f3473786-f8c8-4c6f-88a4-a2d27d853585.png",
-   "url": "https://iqbalfoods.ca/product/barbeque-square-aluminum-foil-set-10pcs-16cm-441529",
-   "category": "Household Items"
-  },
-  {
-   "id": 441530,
-   "name": "BARBEQUE ROUND ALUMINUM FOIL SET 10PCS- 18CM",
-   "price": 2.39,
-   "regular": 4.65,
-   "image": "https://static.tossdown.com/logos/f3473786-f8c8-4c6f-88a4-a2d27d853585.png",
-   "url": "https://iqbalfoods.ca/product/barbeque-round-aluminum-foil-set-10pcs-18cm-441530",
-   "category": "Household Items"
-  },
-  {
-   "id": 441531,
-   "name": "BARBEQUE SQUARE ALUMINUM FOIL SET 10PCS- 18CM",
-   "price": 2.39,
-   "regular": 4.65,
-   "image": "https://static.tossdown.com/logos/f3473786-f8c8-4c6f-88a4-a2d27d853585.png",
-   "url": "https://iqbalfoods.ca/product/barbeque-square-aluminum-foil-set-10pcs-18cm-441531",
-   "category": "Household Items"
-  },
-  {
-   "id": 441532,
-   "name": "DISPOSABLE ROUND PLATE SET 10IN 10 PCS",
-   "price": 2.39,
-   "regular": 3.95,
-   "image": "https://static.tossdown.com/logos/f3473786-f8c8-4c6f-88a4-a2d27d853585.png",
-   "url": "https://iqbalfoods.ca/product/disposable-round-plate-set-10in-10-pcs-441532",
-   "category": "Household Items"
-  },
-  {
-   "id": 441632,
-   "name": "5 PCS RAZOR SET #IQ50-05- WOMEN",
-   "price": 1.19,
-   "regular": 3.95,
-   "image": "https://static.tossdown.com/images/23353e29-df29-4f22-af4f-bc4e2cd40664.webp",
-   "url": "https://iqbalfoods.ca/product/5-pcs-razor-set-iq50-05-women-441632",
-   "category": "Household Items"
-  },
-  {
-   "id": 99588,
-   "name": "Palmolive Dish Washing Liquid Orange 828ml",
-   "price": 2.39,
-   "regular": 5.05,
-   "image": "https://static.tossdown.com/images/b4814a948eed867bb9d82696297e9a3b.jpeg",
-   "url": "https://iqbalfoods.ca/product/palmolive-dish-washing-liquid-orange-828ml-99588",
-   "category": "Household Items"
-  },
-  {
-   "id": 99600,
-   "name": "Palmolive Dish Washing Liquid Original 828ml",
-   "price": 2.39,
-   "regular": 5.05,
-   "image": "https://static.tossdown.com/images/dcf8571e8e0bac4fedf4f32dabd7d8a4.jpeg",
-   "url": "https://iqbalfoods.ca/product/palmolive-dish-washing-liquid-original-828ml-99600",
-   "category": "Household Items"
-  },
-  {
-   "id": 442358,
-   "name": "GLOBAL CHOICE DAL RED LENTILS 2LB",
-   "price": 2.39,
-   "regular": 3.89,
-   "image": "https://static.tossdown.com/images/6d9329af-9a6f-4218-af82-1ff32fde2ca3.webp",
-   "url": "https://iqbalfoods.ca/product/global-choice-dal-red-lentils-2lb-442358",
-   "category": "Daals & Pulses"
-  },
-  {
-   "id": 431882,
-   "name": "GLOBAL CHOICE KABULI CHANA 2LB",
-   "price": 2.39,
-   "regular": 3.89,
-   "image": "https://static.tossdown.com/images/0233e664-c662-4460-8053-02e096813a47.webp",
-   "url": "https://iqbalfoods.ca/product/global-choice-kabuli-chana-2lb-431882",
-   "category": "Daals & Pulses"
-  },
-  {
-   "id": 431883,
-   "name": "GLOBAL CHOICE KALA CHANA 2LB",
-   "price": 2.39,
-   "regular": 3.89,
-   "image": "https://static.tossdown.com/images/537ab43a-5381-461a-9eb1-e76841e10499.webp",
-   "url": "https://iqbalfoods.ca/product/global-choice-kala-chana-2lb-431883",
-   "category": "Daals & Pulses"
-  },
-  {
-   "id": 431884,
-   "name": "GLOBAL CHOICE SPLIT CHANA DAL 2LB",
-   "price": 2.39,
-   "regular": 3.89,
-   "image": "https://static.tossdown.com/images/05057f6e-c068-4aaf-9fe1-4e319465ac05.webp",
-   "url": "https://iqbalfoods.ca/product/global-choice-split-chana-dal-2lb-431884",
-   "category": "Daals & Pulses"
+   "id": 440820,
+   "name": "Aroma King Basmati Rice 10lb",
+   "price": 11.99,
+   "regular": 16.49,
+   "image": "https://static.tossdown.com/images/33a4a8ce-96b7-4a06-8f68-25d928b7ec1a.webp",
+   "url": "https://iqbalfoods.ca/product/aroma-king-basmati-rice-10lb-440820",
+   "category": "Rice"
   }
  ]
 }
